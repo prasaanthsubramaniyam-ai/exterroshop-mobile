@@ -1,0 +1,59 @@
+{
+  "name": "ExterroShop",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "start": "react-native start",
+    "test": "jest",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-native": "0.74.5",
+    "@react-navigation/native": "^6.1.18",
+    "@react-navigation/native-stack": "^6.11.0",
+    "@react-navigation/bottom-tabs": "^6.6.1",
+    "@reduxjs/toolkit": "^2.3.0",
+    "react-redux": "^9.1.2",
+    "axios": "^1.7.9",
+    "react-hook-form": "^7.54.0",
+    "@hookform/resolvers": "^3.9.1",
+    "zod": "^3.23.8",
+    "react-native-paper": "^5.12.5",
+    "react-native-image-picker": "^7.1.2",
+    "react-native-keychain": "^8.2.0",
+    "react-native-safe-area-context": "4.10.5",
+    "react-native-screens": "3.31.1",
+    "react-native-gesture-handler": "2.16.2",
+    "react-native-reanimated": "3.10.1",
+    "react-native-vector-icons": "^10.2.0",
+    "@react-native-async-storage/async-storage": "^2.1.0",
+    "react-native-image-resizer": "^1.4.5",
+    "react-native-fast-image": "^8.6.3",
+    "react-native-dotenv": "^3.4.11",
+    "redux-persist": "^6.0.0",
+    "date-fns": "^4.1.0"
+  },
+  "devDependencies": {
+    "@react-native-community/cli": "13.6.9",
+    "@babel/core": "^7.20.0",
+    "@babel/preset-env": "^7.20.0",
+    "@babel/runtime": "^7.20.0",
+    "@react-native/babel-preset": "0.74.87",
+    "@react-native/eslint-config": "0.74.87",
+    "@react-native/metro-config": "0.74.87",
+    "@react-native/typescript-config": "0.74.87",
+    "@types/react": "^18.2.6",
+    "@types/react-native": "^0.73.0",
+    "@types/react-native-vector-icons": "^6.4.18",
+    "eslint": "^8.57.0",
+    "jest": "^29.6.3",
+    "typescript": "5.0.4"
+  },
+  "jest": {
+    "preset": "react-native"
+  }
+}
